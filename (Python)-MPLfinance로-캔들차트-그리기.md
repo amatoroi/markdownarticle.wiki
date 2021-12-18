@@ -30,4 +30,4 @@ python을 활용한 주가 분석툴을 정리하고자 [프로젝트(Project Bu
 
 [프로젝트(Project Bull Market)](https://amatoroi.github.io/project/#2-%EC%A2%85%EB%AA%A9-%EB%B6%84%EC%84%9D%ED%88%B4project-bull-market)의 가격 정보는 기본적으로 위 형식을 채택하고 있어 별도의 준비가 필요하진 않았다.
 
-단, 주가정보가 일 단위 OHLCV 데이터셋을 기초로 함에 따라, 일봉 뿐 아니라 주봉, 월봉, 년봉을 그리기 위해서는 데이터의 재가공이 필요하며, 다양한 방법이 있겠지만, pandas의 Groupby를 사용하기로 결정했다. 자세한 설명은 [이 포스팅](https://amatoddddddddddddddddddddddddddddddddddddddddddddddddd)을 참고하기 바란다.
+단, 주가정보가 일 단위 OHLCV 데이터셋을 기초로 함에 따라, 일봉 뿐 아니라 **주봉, 월봉, 년봉을 그리기 위해서는 데이터의 재가공이 필요**하며, 다양한 방법이 있겠지만, pandas의 Groupby를 사용하기로 결정했다. 자세한 설명은 [이 포스팅](https://amatoddddddddddddddddddddddddddddddddddddddddddddddddd)을 참고하기 바란다.
